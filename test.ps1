@@ -1,7 +1,7 @@
 $ErrorActionPreference = "Stop"
 $port = 8787
 $token = "test-token-for-local"
-$bin = Join-Path $env:TEMP "claude-router-test.exe"
+$bin = Join-Path $env:TEMP "ccr-test.exe"
 
 go build -o $bin .
 

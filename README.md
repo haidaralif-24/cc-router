@@ -15,10 +15,10 @@ While LiteLLM is a massive, production-grade gateway, it is overkill for a singl
 Download the latest release binary directly via curl:
 
 ```sh
-curl -fsSL https://github.com/haidaralif-24/cc-router/releases/latest/download/claude-router_linux_amd64.tar.gz | tar -xz
-sudo mv claude-router /usr/local/bin/claude-router
-sudo chmod +x /usr/local/bin/claude-router
-claude-router
+curl -fsSL https://github.com/haidaralif-24/cc-router/releases/latest/download/ccr_linux_amd64.tar.gz | tar -xz
+sudo mv ccr /usr/local/bin/ccr
+sudo chmod +x /usr/local/bin/ccr
+ccr
 ```
 
 Or use the install script:
@@ -32,9 +32,9 @@ curl -fsSL https://raw.githubusercontent.com/haidaralif-24/cc-router/main/instal
 Download the latest release zip via curl and extract:
 
 ```powershell
-curl -L -o claude-router.zip https://github.com/haidaralif-24/cc-router/releases/latest/download/claude-router_windows_amd64.zip
-tar -xf claude-router.zip
-.\claude-router.exe
+curl -L -o ccr.zip https://github.com/haidaralif-24/cc-router/releases/latest/download/ccr_windows_amd64.zip
+tar -xf ccr.zip
+.\ccr.exe
 ```
 
 Or use the installer:

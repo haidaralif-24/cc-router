@@ -3,7 +3,7 @@ set -eu
 
 PORT="${PORT:-8787}"
 TOKEN="${TOKEN:-test-token-for-local}"
-BIN="${BIN:-/tmp/claude-router-test}"
+BIN="${BIN:-/tmp/ccr-test}"
 
 go build -o "$BIN" .
 
@@ -26,7 +26,7 @@ cat > "$TMP_DIR/config.json" <<EOF
 }
 EOF
 
-CC_ROUTER_CONFIG="$TMP_DIR/config.json" ROUTER_TOKEN="$TOKEN" "$BIN" > /tmp/claude-router-test.log 2>&1 &
+CC_ROUTER_CONFIG="$TMP_DIR/config.json" ROUTER_TOKEN="$TOKEN" "$BIN" > /tmp/ccr-test.log 2>&1 &
 PID=$!
 
 cleanup() {

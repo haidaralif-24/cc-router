@@ -1,5 +1,5 @@
 # Binaries
-claude-router
+ccr
 *.exe
 *.out
 

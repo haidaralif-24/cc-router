@@ -20,16 +20,16 @@ case "$arch" in
   *) echo "Unsupported architecture: ${arch}" >&2; exit 1 ;;
 esac
 
-asset="claude-router_${os}_${arch}.tar.gz"
+asset="ccr_${os}_${arch}.tar.gz"
 url="https://github.com/${REPO}/releases/${VERSION}/download/${asset}"
 
 tmpdir="$(mktemp -d)"
 trap 'rm -rf "$tmpdir"' EXIT
 
-curl -fsSL "$url" -o "$tmpdir/claude-router.tar.gz"
-tar -xzf "$tmpdir/claude-router.tar.gz" -C "$tmpdir"
-cp "$tmpdir/claude-router" "${BIN_DIR}/claude-router"
-chmod 0755 "${BIN_DIR}/claude-router"
+curl -fsSL "$url" -o "$tmpdir/ccr.tar.gz"
+tar -xzf "$tmpdir/ccr.tar.gz" -C "$tmpdir"
+cp "$tmpdir/ccr" "${BIN_DIR}/ccr"
+chmod 0755 "${BIN_DIR}/ccr"
 
-echo "Installed claude-router to ${BIN_DIR}/claude-router"
-exec "${BIN_DIR}/claude-router"
+echo "Installed ccr to ${BIN_DIR}/ccr"
+exec "${BIN_DIR}/ccr"
